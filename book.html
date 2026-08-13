@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/book.css">
+
+    <title>Books - BookNest</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z"></path>
+                            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 8H20"></path>
+                            <path d="M8 11h8"></path>
+                            <path d="M8 14h6"></path>
+                        </svg>
+                    </span>
+                    <span>BookNest</span>
+                </a>
+            </div>
+
+
+                   <!-- MOBILE MENU CHECKBOX -->
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="menu-icon">
+            ☰
+        </label>
+
+             
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+            
+                <li><a href="categories.html">Categories</a></li>
+                    <li><a href="book.html" class="active">Books</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+       
+
+                <a href="login.html" class="profile-link">
+                    <span class="profile-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="8" r="4"></circle>
+                            <path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"></path>
+                        </svg>
+                    </span>
+                    <span>My Account</span>
+                </a>
+            </div>
+            <!-- Cart -->
+<a href="cart.html" class="cart-link">
+    <span class="cart-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 8H7"></path>
+            <circle cx="10" cy="20" r="1.5"></circle>
+            <circle cx="18" cy="20" r="1.5"></circle>
+        </svg>
+
+        <!-- Cart items count -->
+        <span class="cart-count">3</span>
+    </a>
+    <!--<span class="cart-notification">
+    ✓ Added to Cart
+</span>-->
+
+        </nav>
+    </header>
+
+    <!-- Books Hero -->
+    <section class="books-hero">
+        <div class="books-hero-content">
+            <p>EXPLORE OUR COLLECTION</p>
+
+            <h1>Discover Your Next Book</h1>
+
+            <span>
+                Explore inspiring stories, valuable knowledge,
+                and timeless classics.
+            </span>
+        </div>
+    </section>
+ <section class="book-filter">
+
+    <h2>Browse by Category</h2>
+
+    <div class="filter-buttons">
+
+    <a href="#all-books" class="active">All Books</a>
+    <a href="#fiction">Fiction</a>
+    <a href="#business">Business</a>
+    <a href="#programming">Programming</a>
+    <a href="#self-help">Self Help</a>
+
+</div>
+
+    </div>
+
+</section>
+
+ <!-- ================= FEATURED BOOKS ================= -->
+
+<section class="featured-books" id="all-books">
+
+        <div class="book-container">
+
+
+            <!-- BOOK 1 -->
+                  <div class="book-card">
+
+                    <input type="checkbox" id="heart1" class="heart-check">
+                   <label for="heart1" class="heart-button"> ♥ </label>
+
+
+                   <div class="book-image">
+                    <img
+                        src="../images/book1.jpg"
+                        alt="Atomic Habits" >
+
+                </div>
+
+                <div class="book-info">
+
+                    <p class="book-category">    SELF DEVELOPMENT</p>
+                    <h3> Atomic Habits</h3>
+
+                    <p class="author"> James Clear</p>
+
+                   <div class="book-bottom">
+
+    <span class="price">
+        ₹499
+    </span>
+
+    <input type="checkbox" id="cart1" class="cart-check">
+
+    <label for="cart1" class="view-btn">
+        Add to Cart
+    </label>
+
+</div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 2 -->
+
+            <div class="book-card">
+                 <input type="checkbox" id="heart2" class="heart-check">
+                   <label for="heart2" class="heart-button"> ♥ </label>
+
+                <div class="book-image">
+
+                    <img
+                        src="../images/book2.jpg"
+                        alt="The Psychology of Money"
+                    >
+
+                </div>
+
+                <div class="book-info">
+
+                    <p class="book-category">
+                        FINANCE
+                    </p>
+
+                    <h3>
+                        The Psychology of Money
+                    </h3>
+
+                    <p class="author">
+                        Morgan Housel
+                    </p>
+
+                    <div class="book-bottom">
+
+                        <span class="price">
+                            ₹399
+                        </span>
+
+                        <a href="book.html" class="view-btn">Add to cart</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOK 3 -->
+
+            <div class="book-card">
+                 <input type="checkbox" id="heart3" class="heart-check">
+                   <label for="heart3" class="heart-button"> ♥ </label>
+
+                <div class="book-image">
+
+                    <img
+                        src="../images/book4.jpg"
+                        alt="Think and Grow Rich"
+                    >
+
+                </div>
+
+                <div class="book-info">
+
+                    <p class="book-category">
+                        SELF DEVELOPMENT
+                    </p>
+
+                    <h3>
+                        Think and Grow Rich
+                    </h3>
+
+                    <p class="author">
+                        Napoleon Hill
+                    </p>
+
+                    <div class="book-bottom">
+
+                        <span class="price">
+                            ₹399
+                        </span>
+
+                       <a href="book.html" class="view-btn"> Add to cart</a>
+                    </div>
+
+                </div>
+
+            </div>
+            <!---Book 4-->
+              <div class="book-card">
+                 <input type="checkbox" id="heart4" class="heart-check">
+                   <label for="heart4" class="heart-button"> ♥ </label>
+
+                <div class="book-image">
+
+                    <img
+                        src="../images/book5.jpg"
+                        alt="Ikigai"
+                    >
+
+                </div>
+
+                <div class="book-info">
+
+                    <p class="book-category">
+                        SELF DEVELOPMENT
+                    </p>
+
+                    <h3>
+                        Ikigai
+                    </h3>
+
+                    <p class="author">
+                       Héctor García & Francesc Miralles
+                    </p>
+
+                    <div class="book-bottom">
+
+                        <span class="price">
+                            ₹349
+                        </span>
+
+                      <a href="book.html" class="view-btn"> Add to cart</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            
+            <div class="book-card">
+                 <input type="checkbox" id="heart5" class="heart-check">
+                   <label for="heart5" class="heart-button"> ♥ </label>
+
+                <div class="book-image">
+
+                    <img
+                        src="../images/book3.jpg"
+                        alt="Rich Dad Poor Dad">
+
+                </div>
+
+                <div class="book-info">
+
+                    <p class="book-category">
+                        Finance
+                    </p>
+
+                    <h3>
+                        Rich Dad Poor Dad
+                    </h3>
+
+                    <p class="author">
+                       Robert T. Kiyosaki
+                    </p>
+
+                    <div class="book-bottom">
+
+                        <span class="price">
+                          ₹399
+                        </span>
+
+                        <a href="book.html" class="view-btn">Add to cart</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+   <section class="category-books" id="fiction">
+
+    <h2>Fiction Books</h2>
+
+    <div class="book-container">
+
+        <!-- Fiction Book 1 -->
+
+
+        <div class="book-card">
+             <input type="checkbox" id="heart6" class="heart-check">
+                   <label for="heart6" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/fictional.jpg" alt="The Fault in Our Stars">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">FICTION</p>
+                <h3>The Fault in Our Stars</h3>
+                <p class="author">John Green</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹399</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Fiction Book 2 -->
+        <div class="book-card">
+
+             <input type="checkbox" id="heart7" class="heart-check">
+                   <label for="heart7" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/fictional1.jpg" alt="Harry Potter">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">FICTION</p>
+                <h3>Harry Potter</h3>
+                <p class="author">J.K. Rowling</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹499</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Fiction Book 3 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart8" class="heart-check">
+                   <label for="heart8" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/fictional2.jpg" alt="The Great Gatsby">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">FICTION</p>
+                <h3>The Great Gatsby</h3>
+                <p class="author">F. Scott Fitzgerald</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹349</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Fiction Book 4 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart9" class="heart-check">
+                   <label for="heart9" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/fictional3.jpg" alt="Pride and Prejudice">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">FICTION</p>
+                <h3>Pride and Prejudice</h3>
+                <p class="author">Jane Austen</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹399</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Fiction Book 5 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart10" class="heart-check">
+                   <label for="heart10" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/fictional4.jpg" alt="The Kite Runner">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">FICTION</p>
+                <h3>The Kite Runner</h3>
+                <p class="author">Khaled Hosseini</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹450</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+   <section class="category-books" id="business">
+
+    <h2>Business Books</h2>
+
+    <div class="book-container">
+
+        <!-- Business Book 1 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart11" class="heart-check">
+                   <label for="heart11" class="heart-button"> ♥ </label>
+            <div class="book-image">
+                <img src="../images/business.jpg" alt="The 7 Habits of Highly Effective People">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">BUSINESS</p>
+                <h3>The 7 Habits of Highly Effective People</h3>
+                <p class="author">Stephen R. Covey</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹399</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Business Book 2 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart12" class="heart-check">
+                   <label for="heart12" class="heart-button"> ♥ </label>
+            <div class="book-image">
+                <img src="../images/business1.jpg" alt="Start With Why">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">BUSINESS</p>
+                <h3>Start With Why</h3>
+                <p class="author">Simon Sinek</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹349</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Business Book 3 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart13" class="heart-check">
+                   <label for="heart13" class="heart-button"> ♥ </label>
+            <div class="book-image">
+                <img src="../images/business2.jpg" alt="The Intelligent Investor">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">BUSINESS</p>
+                <h3>The Intelligent Investor</h3>
+                <p class="author">Benjamin Graham</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹499</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+       <!-- Business Book 4 -->
+<div class="book-card">
+
+     <input type="checkbox" id="heart14" class="heart-check">
+                   <label for="heart14" class="heart-button"> ♥ </label>
+
+    <div class="book-image">
+        <img src="../images/business3.jpg" alt="Beyond Wealth">
+    </div>
+
+    <div class="book-info">
+
+        <p class="book-category">BUSINESS</p>
+
+        <h3>Beyond Wealth</h3>
+
+        <p class="author">Alexander Green</p>
+
+        <div class="book-bottom">
+
+            <span class="price">₹450</span>
+
+            <a href="#" class="view-btn">Add to cart</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+        <!-- Business Book 5 -->
+        <div class="book-card">
+                   <input type="checkbox" id="heart15" class="heart-check">
+                   <label for="heart15" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/business4.jpg" alt="Shoe Dog">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">BUSINESS</p>
+                <h3>Shoe Dog</h3>
+                <p class="author">Phil Knight</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹399</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+</section>
+
+
+  <section class="category-books" id="Programming">
+
+    <h2>Programming Books</h2>
+
+    <div class="book-container">
+
+        <!-- Programming Book 1 -->
+        <div class="book-card">
+
+             <input type="checkbox" id="heart16" class="heart-check">
+                   <label for="heart16" class="heart-button"> ♥ </label> 
+            <div class="book-image">
+                <img src="../images/program.jpg" alt="Artificial Intelligence">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">PROGRAMMING</p>
+                <h3>Artificial Intelligence</h3>
+                <p class="author">Stuart Russell & Peter Norvig</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹799</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Programming Book 2 -->
+        <div class="book-card">
+
+             <input type="checkbox" id="heart17" class="heart-check">
+                   <label for="heart17" class="heart-button"> ♥ </label>
+            <div class="book-image">
+                <img src="../images/program1.jpg" alt="Javascript Data Structure and Algorithm">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">PROGRAMMING</p>
+                <h3>Javascript Data Structure And Algorithm</h3>
+                <p class="author">Sammie Bae</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹449</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- programming Book 3 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart18" class="heart-check">
+                   <label for="heart18" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/program2.jpg" alt="HTML and CSS">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">PROGRAMMING</p>
+                <h3>HTML and CSS</h3>
+                <p class="author">jon Duckett</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹599</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+       <!-- Business Book 4 -->
+<div class="book-card">
+     <input type="checkbox" id="heart19" class="heart-check">
+                   <label for="heart19" class="heart-button"> ♥ </label>
+
+
+    <div class="book-image">
+        <img src="../images/program3.jpg" alt="Data Structures Through C">
+    </div>
+
+    <div class="book-info">
+
+        <p class="book-category">PROGRAMMING</p>
+
+        <h3>Data Structures Through C</h3>
+
+        <p class="author">Yashavant Kanetkar</p>
+
+        <div class="book-bottom">
+
+            <span class="price">₹450</span>
+
+            <a href="#" class="view-btn">Add to cart</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+        <!-- programming Book 5 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart20" class="heart-check">
+                   <label for="heart20" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/program4.jpg" alt=" The C Programming Language ">
+            </div>
+
+            <div class="book-info">
+                <p class="book-category">PROGRAMMING</p>
+                <h3>The C Programming Language</h3>
+                <p class="author">Dennis Rithche</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹699</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+</section>
+
+<!------self book----->
+<section class="category-books" id="self-help">
+
+    <h2>Self Help Books</h2>
+
+    <div class="book-container">
+
+        <!-- Self Help Book 1 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart21" class="heart-check">
+                   <label for="heart21" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/self.jpg" alt="The 5 AM Club">
+            </div>
+
+            <div class="book-info">
+
+                <p class="book-category">SELF HELP</p>
+
+                <h3>The 5 AM Club</h3>
+
+                <p class="author">Robin Sharma</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹399</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Self Help Book 2 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart22" class="heart-check">
+                   <label for="heart22" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/self1.jpg" alt="Who Moved My Cheese">
+            </div>
+
+            <div class="book-info">
+
+                <p class="book-category">SELF HELP</p>
+
+                <h3>Who Moved My Cheese?</h3>
+
+                <p class="author">Spencer Johnson</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹299</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Self Help Book 3 -->
+        <div class="book-card">
+             <input type="checkbox" id="heart23" class="heart-check">
+                   <label for="heart23" class="heart-button"> ♥ </label>
+
+            <div class="book-image">
+                <img src="../images/self2.jpg" alt="Eat That Frog">
+            </div>
+
+            <div class="book-info">
+
+                <p class="book-category">SELF HELP</p>
+
+                <h3>Eat That Frog!</h3>
+
+                <p class="author">Brian Tracy</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹349</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Self Help Book 4 -->
+        <div class="book-card">
+                  <input type="checkbox" id="heart24" class="heart-check">
+                   <label for="heart24" class="heart-button"> ♥ </label>
+            <div class="book-image">
+                <img src="../images/self3.jpg" alt="The Monk Who Sold His Ferrari">
+            </div>
+
+            <div class="book-info">
+
+                <p class="book-category">SELF HELP</p>
+
+                <h3>The Monk Who Sold His Ferrari</h3>
+
+                <p class="author">Robin Sharma</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹399</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Self Help Book 5 -->
+        <div class="book-card">
+          
+ <input type="checkbox" id="heart25" class="heart-check">
+
+<label for="heart25" class="heart-button">♥</label>
+
+            <div class="book-image">
+                <img src="../images/self4.jpg" alt="Limitless">
+            </div>
+
+            <div class="book-info">
+
+                <p class="book-category">SELF HELP</p>
+
+                <h3>Limitless</h3>
+
+                <p class="author">Jim Kwik</p>
+
+                <div class="book-bottom">
+                    <span class="price">₹499</span>
+                    <a href="#" class="view-btn">Add to cart</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+<!--------footer section--------->
+
+  <footer class="footer">
+
+    <div class="footer-content">
+
+        <!-- ABOUT -->
+        <div class="footer-about">
+
+            <h2>
+                BookNest
+            </h2>
+
+            <p>
+                Your destination for discovering great books,
+                new ideas and endless stories.
+            </p>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="book.html">
+                Books
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                Email: booknest@gmail.com
+            </p>
+
+            <p>
+                Phone: +91 98765 43210
+            </p>
+
+        </div>
+
+
+        <!-- FOLLOW US -->
+        <div class="footer-social-section">
+
+            <h3>
+                Follow Us
+            </h3>
+
+            <div class="footer-social">
+
+                <!-- Facebook -->
+                <a href="#" class="social-icon facebook"
+                   aria-label="Facebook">
+
+                    <svg viewBox="0 0 24 24">
+                        <path d="M14 8h3V4h-3c-3.3 0-5 1.7-5 5v3H6v4h3v8h4v-8h3l1-4h-4V9c0-.7.3-1 1-1z"/>
+                    </svg>
+
+                </a>
+
+
+                <!-- Instagram -->
+                <a href="#" class="social-icon instagram"
+                   aria-label="Instagram">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <rect x="3" y="3"
+                              width="18"
+                              height="18"
+                              rx="5"/>
+
+                        <circle cx="12" cy="12" r="4"/>
+
+                        <circle cx="17.5"
+                                cy="6.5"
+                                r="1"/>
+
+                    </svg>
+
+                </a>
+
+
+                <!-- X / Twitter -->
+                <a href="#" class="social-icon twitter"
+                   aria-label="X">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path d="M18.9 2H22l-6.8 7.8L23 22h-6.1l-4.8-6.3L6.6 22H3.5l7.2-8.3L3 2h6.2l4.3 5.7L18.9 2zm-1.1 17.8h1.7L8.3 4H6.5l11.3 15.8z"/>
+
+                    </svg>
+
+                </a>
+
+
+                <!-- YouTube -->
+                <a href="#" class="social-icon youtube"
+                   aria-label="YouTube">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8z"/>
+
+                        <path class="youtube-play"
+                              d="M9.5 8.2v7.6l6.5-3.8-6.5-3.8z"/>
+
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="copyright">
+
+        <p>
+            © 2026 BookNest. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+</body>
+</html>

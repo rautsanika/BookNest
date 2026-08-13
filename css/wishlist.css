@@ -1,0 +1,403 @@
+/* =========================================================
+   WISHLIST PAGE
+========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* =========================================================
+   WISHLIST BACKGROUND
+========================================================= */
+
+.wishlist-page {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+
+    padding: 60px 5% 80px;
+
+    background-image:
+        linear-gradient(
+            rgba(248, 247, 241, 0.20),
+              rgba(248, 247, 241, 0.20)
+        ),
+        url("../images/background2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    box-sizing: border-box;
+}
+/* =========================================================
+   HEADING
+========================================================= */
+
+.wishlist-page .wishlist-heading {
+    width: 100%;
+
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+.wishlist-page .wishlist-heading p {
+    margin: 0 0 8px;
+
+    color: #e87512;
+
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.wishlist-page .wishlist-heading h1 {
+    margin: 0 0 10px;
+
+    color: white;
+
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 75px;
+    font-weight: 400;
+
+    line-height: 1.1;
+}
+
+.wishlist-page .wishlist-heading span {
+    color:white;
+
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.wishlist-page .wishlist-container {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 26px;
+}
+
+
+/* =========================================================
+   WISHLIST CARD
+========================================================= */
+
+.wishlist-page .wishlist-card {
+    width: 690px;
+    min-height: 300px;
+
+    position: relative;
+    left: 200px;
+
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 28px;
+
+    background: #ffffff;
+
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    box-sizing: border-box;
+
+    transition: 0.3s ease;
+}
+
+.wishlist-page .wishlist-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================================================
+   BOOK IMAGE
+========================================================= */
+
+.wishlist-page .wishlist-image {
+    width: 220px;
+    height: 235px;
+
+    flex: 0 0 140px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+}
+
+.wishlist-page .wishlist-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+  border-radius: 10px;
+    object-fit:contain;
+}
+/* =========================================================
+   BOOK INFORMATION
+========================================================= */
+.wishlist-page .wishlist-info {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+    justify-content: center;
+
+    margin-left: 50px;
+    text-align: left;
+}
+
+.wishlist-page .wishlist-info p {
+    margin: 0 0 10px;
+
+    color: #e87512;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.wishlist-page .wishlist-info h2 {
+    margin: 0 0 8px;
+
+    color: #092b46;
+
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+
+    line-height: 1.2;
+}
+
+.wishlist-page .wishlist-info h4 {
+    margin: 0 0 18px;
+
+    color: #666666;
+
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.wishlist-page .wishlist-price {
+    margin-bottom: 18px;
+
+    color: #092b46;
+
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   VIEW BOOK BUTTON
+========================================================= */
+
+.wishlist-page .view-book {
+    height: 44px;
+
+    padding: 0 22px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #092e4a;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.wishlist-page .view-book:hover {
+    background: #e87512;
+    color: #ffffff;
+
+    transform: translateY(-2px);
+}
+/* =========================================================
+   NAVBAR WISHLIST ICON
+========================================================= */
+
+.navbar .wishlist-link {
+    width: 40px;
+    height: 40px;
+
+    margin-left: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #092e4a;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.navbar .wishlist-link svg {
+    width: 25px;
+    height: 25px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.8;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.navbar .wishlist-link:hover {
+    color: #e87512;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .wishlist-page .wishlist-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .wishlist-page {
+        padding: 40px 20px 60px;
+
+        background-attachment: scroll;
+    }
+
+    .wishlist-page .wishlist-heading {
+        margin-bottom: 35px;
+    }
+
+    .wishlist-page .wishlist-heading h1 {
+        font-size: 45px;
+    }
+
+    .wishlist-page .wishlist-heading span {
+        font-size: 15px;
+    }
+
+    .wishlist-page .wishlist-card {
+        gap: 15px;
+
+        padding: 15px;
+    }
+
+    .wishlist-page .wishlist-image {
+        width: 100px;
+        height: 140px;
+
+        flex-basis: 100px;
+    }
+
+    .wishlist-page .wishlist-info h2 {
+        font-size: 22px;
+    }
+
+    .wishlist-page .wishlist-info h4 {
+        font-size: 13px;
+    }
+
+    .wishlist-page .wishlist-price {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .wishlist-page {
+        padding: 35px 15px 50px;
+    }
+
+    .wishlist-page .wishlist-card {
+        gap: 12px;
+
+        padding: 12px;
+    }
+
+    .wishlist-page .wishlist-image {
+        width: 80px;
+        height: 115px;
+
+        flex-basis: 80px;
+    }
+
+    .wishlist-page .wishlist-info h2 {
+        font-size: 19px;
+    }
+
+    .wishlist-page .wishlist-info h4 {
+        font-size: 12px;
+    }
+
+    .wishlist-page .wishlist-price {
+        font-size: 15px;
+    }
+
+    .wishlist-page .view-book {
+        height: 36px;
+
+        padding: 0 13px;
+
+        font-size: 13px;
+    }
+
+}

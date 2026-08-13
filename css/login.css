@@ -1,0 +1,316 @@
+/* ================= ACCOUNT PAGE ================= */
+
+.account-page {
+    position: relative;
+
+    min-height: calc(100vh - 80px);
+
+    padding: 65px 20px;
+
+    background-image:
+     linear-gradient(
+    rgba(248, 247, 241, 0.16),
+    rgba(248, 247, 241, 0.16)
+),
+    
+        url("../images/background2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+}
+
+html{
+    scroll-behavior:smooth;
+
+}
+.account-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ================= PAGE HEADING ================= */
+
+.account-heading {
+    margin-bottom: 38px;
+}
+
+.account-heading h1 {
+    margin: 0 0 12px;
+    font-size: 50px;
+    font-weight: 700;
+    color:white;
+}
+
+.account-heading p {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.6;
+    color:#e28935;
+}
+
+
+/* ================= PROFILE CARD ================= */
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background: #ffffff;
+    padding: 30px 34px;
+    border-radius: 16px;
+    border: 1px solid #e8e4dc;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.05);
+    margin-bottom: 32px;
+}
+
+
+/* ================= PROFILE AVATAR ================= */
+
+.profile-avatar {
+    width: 78px;
+    height: 78px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #071b35;
+}
+
+.profile-avatar svg {
+    width: 39px;
+    height: 39px;
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* ================= PROFILE INFO ================= */
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info h2 {
+    margin: 0 0 7px;
+    font-size: 27px;
+    font-weight: 700;
+    color: #071b35;
+}
+
+.profile-info p {
+    margin: 0;
+    font-size: 17px;
+    color: #777;
+}
+
+
+/* ================= EDIT PROFILE ================= */
+
+.edit-profile {
+    padding: 13px 27px;
+    border: 1px solid #071b35;
+    background: transparent;
+    color: #071b35;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.edit-profile:hover {
+    background: #071b35;
+    color: #ffffff;
+}
+/* ================= ACCOUNT GRID ================= */
+
+.account-grid {
+    display: grid;
+  grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+/* ================= ACCOUNT CARD ================= */
+
+.account-card {
+    position: relative;
+    background: #ffffff;
+    padding: 32px;
+    min-height: 185px;
+    border-radius: 16px;
+    border: 1px solid #e8e4dc;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: all 0.25s ease;
+}
+
+.account-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ================= CARD ICON ================= */
+
+.card-icon {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1eee7;
+    border-radius: 11px;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* ================= CARD TITLE ================= */
+
+.account-card h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #071b35;
+}
+
+
+/* ================= CARD DESCRIPTION ================= */
+
+.account-card p {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #777;
+}
+
+
+/* ================= CARD LINK ================= */
+
+.account-card a {
+    display: inline-block;
+    margin-top: 22px;
+    color: #071b35;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.account-card a:hover {
+    text-decoration: underline;
+    transform: translateX(3px);
+}
+
+
+/* ================= LOGOUT ================= */
+.logout-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+.logout-btn {
+    width: 118px;
+    height: 42px;
+    padding: 0;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #071b35;
+   color:#e28935;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.25s ease;
+
+    box-shadow: 0 4px 10px rgba(7, 27, 53, 0.20);
+}
+
+.logout-btn:hover {
+
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(197, 139, 85, 0.25);
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .account-page {
+        padding: 45px 15px;
+    }
+
+
+    /* Heading */
+
+    .account-heading {
+        margin-bottom: 28px;
+    }
+
+    .account-heading h1 {
+        font-size: 36px;
+    }
+
+    .account-heading p {
+        font-size: 17px;
+    }
+
+
+    /* Profile */
+
+    .profile-card {
+        flex-wrap: wrap;
+
+        padding: 25px;
+    }
+
+    .profile-info h2 {
+        font-size: 23px;
+    }
+
+    .profile-info p {
+        font-size: 16px;
+    }
+
+    .edit-profile {
+        width: 100%;
+    }
+
+
+    /* Cards */
+
+    .account-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .account-card {
+        padding: 27px;
+    }
+
+    .account-card h3 {
+        font-size: 22px;
+    }
+
+    .account-card p {
+        font-size: 16px;
+    }
+
+}
